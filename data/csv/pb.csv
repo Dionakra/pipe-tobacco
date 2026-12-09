@@ -503,15 +503,15 @@ Al-Waha 66 (200 g);15,45;17,75
 Al-Waha 66 (50 g);3,85;4,45
 Al-Waha Amor (200 g);15,45;17,75
 Al-Waha Amor (50 g);3,85;4,45
-Al-Waha Big Boy (200 g);15,95;18,35
-Al-Waha Big Boy (50 g);4,2;4,85
+Al-Waha Big Boy (200 g);16,5;19
+Al-Waha Big Boy (50 g);4,5;5,2
 Al-Waha Big Boy Groz (50 g);3,85;4,45
-Al-Waha Blue Lion (200 g);15,95;18,35
-Al-Waha Blue Lion (50 g);4,2;4,85
+Al-Waha Blue Lion (200 g);16,5;19
+Al-Waha Blue Lion (50 g);4,5;5,2
 Al-Waha Blue Van Cre (200 g);15,45;17,75
 Al-Waha Blue Van Crea (50 g);3,85;4,45
-Al-Waha Casper (200 g);15,95;18,35
-Al-Waha Casper (50 g);4,2;4,85
+Al-Waha Casper (200 g);16,5;19
+Al-Waha Casper (50 g);4,5;5,2
 Al-Waha Casper Groz (50 g);3,85;4,45
 Al-Waha Dirty Thirty (200 g);15,45;17,75
 Al-Waha Dirty Thirty (50 g);3,85;4,45
@@ -551,8 +551,8 @@ Al-Waha Hot'n Cold (50 g);3,85;4,45
 Al-Waha Lazourdi (200 g);15,45;17,75
 Al-Waha Lazourdi (50 g);3,85;4,45
 Al-Waha Lazourdi Groz (50 g);3,85;4,45
-Al-Waha Lcorce (200 g);15,95;18,35
-Al-Waha Lcorce (50 g);4,2;4,85
+Al-Waha Lcorce (200 g);16,5;19
+Al-Waha Lcorce (50 g);4,5;5,2
 Al-Waha Lem Min (200 g);15,45;17,75
 Al-Waha Lem Min (50 g);3,85;4,45
 Al-Waha Libella Swing (200 g);15,45;17,75
@@ -561,12 +561,12 @@ Al-Waha Libuma (200 g);15,45;17,75
 Al-Waha Libuma (50 g);3,85;4,45
 Al-Waha Mang Lem Ned (200 g);15,45;17,75
 Al-Waha Mang Lem Ned (50 g);3,85;4,45
-Al-Waha Masala (200 g);15,95;18,35
-Al-Waha Masala (50 g);4,2;4,85
+Al-Waha Masala (200 g);16,5;19
+Al-Waha Masala (50 g);4,5;5,2
 Al-Waha Min Fusion (200 g);15,45;17,75
 Al-Waha Min Fusion (50 g);3,85;4,45
-Al-Waha Panana Van (200 g);15,95;18,35
-Al-Waha Panana Van (50 g);4,2;4,85
+Al-Waha Panana Van (200 g);16,5;19
+Al-Waha Panana Van (50 g);4,5;5,2
 Al-Waha Paradisio (200 g);15,45;17,75
 Al-Waha Paradisio (50 g);3,85;4,45
 Al-Waha Pikchu (200 g);15,45;17,75
@@ -584,8 +584,8 @@ Al-Waha Sweet Africa (50 g);3,85;4,45
 Al-Waha Sweet Africa Groz (50 g);3,85;4,45
 Al-Waha The Devil (200 g);15,45;17,75
 Al-Waha The Devil (50 g);3,85;4,45
-Al-Waha Tornado (200 g);15,95;18,35
-Al-Waha Tornado (50 g);4,2;4,85
+Al-Waha Tornado (200 g);16,5;19
+Al-Waha Tornado (50 g);4,5;5,2
 Al-Waha Trex (200 g);15,45;17,75
 Al-Waha Trex (50 g);3,85;4,45
 Al-Waha Two App (200 g);15,45;17,75
@@ -988,10 +988,14 @@ Capital Bra Huba Ola (200 g);17,5;20,1
 Capital Bra Huba Ola (50 g);4,95;5,7
 Capìtal Bra Lecker Lecker (200 g);17,5;20,1
 Capital Bra Lecker Lecker (50 g);4,95;5,7
+Capital Bra Monkeyk D. Fluffy (200 g);17,5;20,1
+Capital Bra Monkeyk D. Fluffy (50 g);4,95;5,7
 Capital Bra Naughty Girl (200 g);17,5;20,1
 Capital Bra Naughty Girl (50 g);4,95;5,7
 Capital Bra Pomshwk (200 g);17,5;20,1
 Capital Bra Pomshwk (50 g);4,95;5,7
+Capital Bra Red Baunty (200 g);17,5;20,1
+Capital Bra Red Baunty (50 g);4,95;5,7
 Capital Bra Wann Dann (200 g);17,5;20,1
 Capital Bra Wann Dann (50 g);4,95;5,7
 Capstan Gold Navy Cut (50 g);10,9;12,55
@@ -1888,6 +1892,7 @@ Kaja Her Pleasure (100 g);15,95;18,35
 Kaja Jmpricot (100 g);15,95;18,35
 Kaja Kernamel (100 g);15,95;18,35
 Kaja La Passion (100 g);15,95;18,35
+Kaja Love & A (100 g);15,95;18,35
 Kaja Love Anda (100 g);15,95;18,35
 Kaja LTP (100 g);15,95;18,35
 Kaja Manssi (100 g);15,95;18,35
@@ -2153,6 +2158,7 @@ Mr. Shisha Jheez (200 g);17;19,55
 Mr. Shisha Jheez (50 g);4,85;5,6
 Mr. Shisha Lamint Amal (200 g);17;19,55
 Mr. Shisha Lamint Amal (50 g);4,85;5,6
+Mr. Shisha Lamint Amal (500 g);39,95;45,95
 Mr. Shisha Late Night (100 g);7,5;8,6
 Mr. Shisha Late Night (200 g);17;19,55
 Mr. Shisha Late Night (50 g);4,85;5,6
@@ -2776,25 +2782,33 @@ Sapphire Crown Alpine Straw (100 g);15,95;18,35
 Sapphire Crown Apl Strudl (100 g);15,95;18,35
 Sapphire Crown Aprl (100 g);15,95;18,35
 Sapphire Crown Ba Na2 (100 g);15,95;18,35
+Sapphire Crown Bit Cher (100 g);15,95;18,35
 Sapphire Crown Code Red (100 g);15,95;18,35
 Sapphire Crown Crownberri (100 g);15,95;18,35
+Sapphire Crown Ekzo (100 g);15,95;18,35
 Sapphire Crown Froostyle (100 g);15,95;18,35
 Sapphire Crown Green T & Co (100 g);15,95;18,35
 Sapphire Crown Hazel Crush (100 g);15,95;18,35
 Sapphire Crown Indian Stuff (100 g);15,95;18,35
 Sapphire Crown Italimisu (100 g);15,95;18,35
+Sapphire Crown Kiki (100 g);15,95;18,35
 Sapphire Crown Kraven (100 g);15,95;18,35
 Sapphire Crown Ladan (100 g);15,95;18,35
 Sapphire Crown Lelo (100 g);15,95;18,35
 Sapphire Crown Love Above (100 g);15,95;18,35
 Sapphire Crown Love Under Tonik (100 g);15,95;18,35
+Sapphire Crown Manza Liri (100 g);15,95;18,35
 Sapphire Crown Mejumi (100 g);15,95;18,35
 Sapphire Crown Mng Maduro (100 g);15,95;18,35
+Sapphire Crown Mors (100 g);15,95;18,35
 Sapphire Crown Persik (100 g);15,95;18,35
 Sapphire Crown Pineberri (100 g);15,95;18,35
+Sapphire Crown Polar (100 g);15,95;18,35
 Sapphire Crown Sun Grande (100 g);15,95;18,35
 Sapphire Crown Tropic Jus (100 g);15,95;18,35
 Sapphire Crown Velvet (100 g);15,95;18,35
+Sapphire Crown X Twinby Julietta (100 g);15,95;18,35
+Sapphire Crown X Twinby Paco Raban (100 g);15,95;18,35
 Sapphire Crown Yozo Hani (100 g);15,95;18,35
 Savacco 6IX Blend (200 g);14,95;17,2
 Savacco 6IX Blend (50 g);3,95;4,55
@@ -2835,12 +2849,15 @@ Savinelli Leonardo (100 g);28;32,2
 Savinelli The Balkans (Gelb - Yellow) (50 g);18;20,7
 Sayes! Basil (100 g);11,95;13,75
 Sayes! Beri Drinq (100 g);11,95;13,75
+Sayes! Blaro (100 g);11,95;13,75
 Sayes! Cher (100 g);11,95;13,75
 Sayes! Dominika (100 g);11,95;13,75
+Sayes! Eldery Ti (100 g);11,95;13,75
 Sayes! Fryz (100 g);11,95;13,75
 Sayes! Ginbrew (100 g);11,95;13,75
 Sayes! Grent (100 g);11,95;13,75
 Sayes! Kiv Smooth (100 g);11,95;13,75
+Sayes! Lemafy (100 g);11,95;13,75
 Sayes! Noir Bry (100 g);11,95;13,75
 Sayes! Oputia (100 g);11,95;13,75
 Sayes! Passika (100 g);11,95;13,75
@@ -2851,6 +2868,7 @@ Sayes! Rokman (100 g);11,95;13,75
 Sayes! Shak (100 g);11,95;13,75
 Sayes! Sorb (100 g);11,95;13,75
 Sayes! Spayz (100 g);11,95;13,75
+Sayes! Straw (100 g);11,95;13,75
 Sayes! Tropic (100 g);11,95;13,75
 Sayes! Zola (100 g);11,95;13,75
 Scaferlati Caporal  (40 g);8,1;9,3
