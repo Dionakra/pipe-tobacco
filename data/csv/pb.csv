@@ -72,12 +72,14 @@ Adalya Blue I'ss (990 g);65;74,75
 Adalya Blue Lych (50 g);3,85;4,45
 Adalya Blue Yellow (200 g);14;16,1
 Adalya Blue Yellow (50 g);3,85;4,45
+Adalya Blue Yellow (990 g);65;74,75
 Adalya Chwng Kizz (1000 g);54,95;63,2
 Adalya Chwng Waterloo (50 g);3,85;4,45
 Adalya Chwng Wood Kizz (1000 g);54,95;63,2
 Adalya Chwng Wood Kizz (200 g);14;16,1
 Adalya Chwng Wood Kizz (50 g);3,85;4,45
 Adalya Cindy's (50 g);3,85;4,45
+Adalya Deja La (50 g);3,85;4,45
 Adalya Desperado (50 g);3,85;4,45
 Adalya Dragan Code (50 g);3,85;4,45
 Adalya Dulcinea (50 g);3,85;4,45
@@ -94,6 +96,9 @@ Adalya Hawaii (990 g);65;74,75
 Adalya I´ss Kaktu (50 g);3,85;4,45
 Adalya I'ss (50 g);3,85;4,45
 Adalya I'ss Boni (50 g);3,85;4,45
+Adalya I'ss Cream (50 g);3,85;4,45
+Adalya I'ss Dark Mocha (50 g);3,85;4,45
+Adalya I'ss Latt Mocha (50 g);3,85;4,45
 Adalya I'ss Lie On The Rocks (1000 g);65;74,75
 Adalya I'ss Lie on the Rocks (50 g);3,85;4,45
 Adalya I'ss Lie On The Rocks (990 g);65;74,75
@@ -121,8 +126,10 @@ Adalya Manko Tanko I'ss (50 g);3,85;4,45
 Adalya Manko Tanko I'ss (990 g);65;74,75
 Adalya Moon Dream (200 g);14;16,1
 Adalya Moon Dream (50 g);3,85;4,45
+Adalya N-Joy (50 g);3,85;4,45
 Adalya Pair Kizz (50 g);3,85;4,45
 Adalya Paradiso I'ss (50 g);3,85;4,45
+Adalya Paris Kiss (50 g);3,85;4,45
 Adalya Passion Kizz (50 g);3,85;4,45
 Adalya Punkman (50 g);3,85;4,45
 Adalya Pych Blue Kizz (50 g);3,85;4,45
@@ -130,6 +137,7 @@ Adalya Red Alert I'ss (1000 g);54,95;63,2
 Adalya Red Alert l'ss (50 g);3,85;4,45
 Adalya Rhapsody (50 g);3,85;4,45
 Adalya Skyfall (50 g);3,85;4,45
+Adalya Straw Bana Shake (50 g);3,85;4,45
 Adalya Sweess Boom (1000 g);65;74,75
 Adalya Sweess Boom (200 g);14;16,1
 Adalya Sweess Boom (50 g);3,85;4,45
@@ -934,6 +942,8 @@ Cannibal Brute (45 g);3,3;3,8
 Cannibal Brute (50 g);3,95;4,55
 Cannibal Brute (60 g);4,5;5,2
 Cannibal Bubble (45 g);3,3;3,8
+Cannibal Cain (180 g);15,9;18,3
+Cannibal Cain (50 g);4,5;5,2
 Cannibal Clown (45 g);3,3;3,8
 Cannibal Clown (60 g);4,5;5,2
 Cannibal Cold Blood (180 g);15,9;18,3
@@ -2783,11 +2793,14 @@ Sapphire Crown Apl Strudl (100 g);15,95;18,35
 Sapphire Crown Aprl (100 g);15,95;18,35
 Sapphire Crown Ba Na2 (100 g);15,95;18,35
 Sapphire Crown Bit Cher (100 g);15,95;18,35
+Sapphire Crown Bright Side (100 g);15,95;18,35
 Sapphire Crown Code Red (100 g);15,95;18,35
 Sapphire Crown Crownberri (100 g);15,95;18,35
+Sapphire Crown Eden Framboa (100 g);15,95;18,35
 Sapphire Crown Ekzo (100 g);15,95;18,35
 Sapphire Crown Froostyle (100 g);15,95;18,35
 Sapphire Crown Green T & Co (100 g);15,95;18,35
+Sapphire Crown Greyproot (100 g);15,95;18,35
 Sapphire Crown Hazel Crush (100 g);15,95;18,35
 Sapphire Crown Indian Stuff (100 g);15,95;18,35
 Sapphire Crown Italimisu (100 g);15,95;18,35
@@ -2847,8 +2860,10 @@ Savinelli Cavendish (Braun-Brown) (50 g);18;20,7
 Savinelli English Mixture (Grün-Green)(50 g);18;20,7
 Savinelli Leonardo (100 g);28;32,2
 Savinelli The Balkans (Gelb - Yellow) (50 g);18;20,7
+Sayes! Basil (100 g);11,95;13,75
 Sayes! Beri Drinq (100 g);11,95;13,75
 Sayes! Blaro (100 g);11,95;13,75
+Sayes! Cher (100 g);11,95;13,75
 Sayes! Dominika (100 g);11,95;13,75
 Sayes! Eldery Ti (100 g);11,95;13,75
 Sayes! Fryz (100 g);11,95;13,75
@@ -2864,6 +2879,7 @@ Sayes! Pinkman (200 g);22,5;25,9
 Sayes! Raspi (100 g);11,95;13,75
 Sayes! Rokman (100 g);11,95;13,75
 Sayes! Shak (100 g);11,95;13,75
+Sayes! Sorb (100 g);11,95;13,75
 Sayes! Spayz (100 g);11,95;13,75
 Sayes! Straw (100 g);11,95;13,75
 Sayes! Tropic (100 g);11,95;13,75
